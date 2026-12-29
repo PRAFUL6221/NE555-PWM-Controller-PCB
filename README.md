@@ -38,3 +38,16 @@ NE555-PWM-Controller-PCB/
 ├── NE555_PWM_Controller.png          # 3D board preview image
 ├── LICENSE                           # MIT License
 └── README.md
+
+
+How to Open & View
+1. Clone or download this repository.
+
+2. Open NE555_PWM_Controller.kicad_pro in KiCad to inspect the schematic and PCB layout.
+
+3. To review manufacturing files directly, open the contents of the gerbers/ folder in KiCad Gerber Viewer (or any online Gerber viewer).
+
+License
+This project is licensed under the MIT License.
+
+Author: Praful Sagar Patil
