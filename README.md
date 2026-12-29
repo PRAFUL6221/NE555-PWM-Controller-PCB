@@ -38,7 +38,7 @@ NE555-PWM-Controller-PCB/
 ├── NE555_PWM_Controller.png          # 3D board preview image
 ├── LICENSE                           # MIT License
 └── README.md
-'''
+```
 
 ## How to Open & View
 1. Clone or download this repository.
